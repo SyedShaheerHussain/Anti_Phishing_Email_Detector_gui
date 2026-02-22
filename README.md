@@ -388,3 +388,21 @@ No:
 
 >[!note]
 > **This project demonstrates a complete real‑world AI cybersecurity solution combining Machine Learning, GUI, databases, and visualization — suitable for academic, professional, and commercial use.**
+
+## ⭐ Support & Engagement
+
+If you find this repository useful or insightful, please consider:
+
+- ⭐ Starring the repository
+- 🔁 Sharing it within your network
+- 👤 Following my GitHub profile for future projects and updates
+
+Your support helps drive continued innovation and open-source contributions.
+
+— Syed Shaheer Hussain
+
+[![GitHub followers](https://img.shields.io/github/followers/SyedShaheerHussain?label=Follow&style=social)](https://github.com/SyedShaheerHussain)
+
+![Followers](https://img.shields.io/github/followers/SyedShaheerHussain?label=Followers&color=blue)
+
+![Stars](https://img.shields.io/github/stars/SyedShaheerHussain/Anti_Phishing_Email_Detector_gui?label=Stars&color=yellow)
